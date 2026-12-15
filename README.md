@@ -59,3 +59,9 @@ To have both agents start together, enable **Settings → Parallel team** for th
 The Rust backend starts the two CLIs on your machine. Tauri displays the shared conversation, attachments and terminal. The frontend is bundled from [app/ui](app/ui) during the Cargo build.
 
 Chat history is stored locally. The CLIs can send prompts, code and other context to their providers under your own accounts. Provider usage limits and charges may apply. Keep chat history, credentials and recordings out of version control.
+
+## License and disclaimer
+
+Combined is released under the [MIT License](LICENSE).
+
+Combined is an unofficial, independent project. It is not affiliated with, endorsed by, or sponsored by Anthropic or OpenAI. "Claude", "Claude Code", "OpenAI" and "Codex" are trademarks of their respective owners and are used only to describe the tools Combined works with. Combined runs the official `claude` and `codex` command-line tools under your own accounts; you are responsible for following the terms of service of each provider.
