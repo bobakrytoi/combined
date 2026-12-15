@@ -1,0 +1,370 @@
+# Combined voice vocabulary
+# Edit freely. Changes apply on the next dictation, no restart needed.
+#
+# [prompt]   A hint for Whisper. Whisper only reads ~220 tokens of it, so keep the
+#            most important words first. Write it like natural speech.
+# [replace]  Fixes applied after recognition. One rule per line:
+#               variant | variant | ... => Result
+#            Matching ignores case and works on whole words.
+#            A trailing ~ on a variant also accepts Russian endings
+#            (клод~ matches клод, клода, клоду, клодом, клоде …).
+#            Spaces inside a variant match any spacing or a hyphen.
+# [drop]     Phrases Whisper sometimes hallucinates. Removed from the result.
+
+[prompt]
+Пишу команде: Claude, Codex и ChatGPT. Задача на Rust и TypeScript: сгенерируй компонент на React, закоммить, запушь в GitHub, открой pull request, задеплой. Пофикси баг в API, отрефактори функцию, запусти cargo build, npm install, проверь Tauri, Docker, Linux, JSON, README, VS Code, Claude Code, Codex CLI, Opus, Sonnet, OpenAI, Anthropic, Python, Node.js, Next.js, PostgreSQL, Redis, WebSocket, async/await, frontend, backend, UI, CSS, HTML, SQL, CLI, SDK, LLM, MCP, endpoint.
+
+[replace]
+# ── our team ──────────────────────────────────────────────
+клод~ | клауд~ | клауди | клоди | claud => Claude
+клод код~ | клауд код~ | claude код => Claude Code
+кодекс~ | кодэкс~ | codecs | кодекc => Codex
+кодекс си эл ай | кодекс клиай => Codex CLI
+чат джипити | чат гпт | чатгпт | чатджипити | чат gpt | чат джи пи ти => ChatGPT
+джипити | джи пи ти | гпт => GPT
+опенэйай | опен эй ай | опенай | опен ай | open ai => OpenAI
+антропик~ | энтропик~ | антропек => Anthropic
+опус~ => Opus
+соннет~ | сонэт~ => Sonnet
+хайку => Haiku
+комбайнд | комбайн д | комбаинд => Combined
+эм си пи | эмсипи => MCP
+эл эл эм | элэлэм => LLM
+эй ай | эйай => AI
+
+# ── languages ─────────────────────────────────────────────
+раст | раста | расте | растом | расту | руст~ => Rust
+тайпскрипт~ | тайп скрипт~ | тайпскрипта => TypeScript
+джаваскрипт~ | джава скрипт~ | ява скрипт~ => JavaScript
+джава => Java
+котлин~ => Kotlin
+свифт~ => Swift
+питон~ | пайтон~ | пайтан~ => Python
+голанг~ | гоуланг~ => Go
+си шарп | сишарп => C#
+пи эйч пи | пхп => PHP
+луа => Lua
+зиг => Zig
+эликсир => Elixir
+хаскель~ | хаскел~ => Haskell
+баш => bash
+шелл => shell
+эс кью эль | эскуэль => SQL
+эйч ти эм эль | хтмл => HTML
+си эс эс | цсс => CSS
+джейсон~ | джисон~ | json~ => JSON
+ямл~ | ямль~ => YAML
+томл~ => TOML
+маркдаун~ => Markdown
+регэксп~ | регекс~ | регулярк~ => regex
+вебассембли | васм => WebAssembly
+
+# ── frameworks & libs ─────────────────────────────────────
+реакт | реакта | реакте | реактом | реакту | риакт~ => React
+реакт нейтив => React Native
+некст джей эс | некстджс | некст жс => Next.js
+си плюс плюс | сиплюсплюс => C++
+вью джей эс | вьюджс => Vue
+свелт~ | свелте => Svelte
+ангуляр~ => Angular
+тейлвинд~ | тайлвинд~ | тэйлвинд~ => Tailwind
+шадсиэн | шад си эн => shadcn
+ноуд джей эс | нод джей эс | нода джс | нодджс | ноджс => Node.js
+нода | ноду | ноде | нодой => Node
+дено => Deno
+бан рантайм | бан джей эс => Bun
+экспресс джей эс => Express
+фастапи | фаст апи | фаст эй пи ай => FastAPI
+джанго => Django
+фласк~ => Flask
+пайдантик~ => Pydantic
+нампай | нампи => NumPy
+пандас~ => pandas
+пайторч~ | пай торч => PyTorch
+тензорфлоу => TensorFlow
+таури | тори апп | таори => Tauri
+электрон | электроне | электроном | электрона => Electron
+серде => serde
+аксум | эксум => axum
+клап => clap
+джи ти кей | гтк => GTK
+вайт => Vite
+вебкит~ => WebKit
+кафка стримс => Kafka
+вулкан апи | vulkan апи => Vulkan API
+прометеус~ => Prometheus
+вебпак~ => webpack
+эс линт | еслинт => ESLint
+преттир~ | притир~ => Prettier
+джест~ => Jest
+вайтест => Vitest
+плейрайт~ | плэйрайт~ => Playwright
+паппетир~ | паппетер~ => Puppeteer
+селениум~ => Selenium
+призма | призму | призмой => Prisma
+граф кью эль | графкуэль | графкл => GraphQL
+трпц | ти ар пи си => tRPC
+зод => Zod
+редакс~ => Redux
+зустанд~ => Zustand
+three джей эс | три джей эс => Three.js
+дэ три | д3 джей эс => D3
+вебсокет~ | веб сокет~ => WebSocket
+вебджиэль | веб джи эль => WebGL
+вебджипию | веб джи пи ю => WebGPU
+рэббит эм кью | реббит => RabbitMQ
+ффмпег~ | эф эф эм пег~ => ffmpeg
+имейджмэджик | имэдж мэджик => ImageMagick
+виспер~ | вишпер~ => Whisper
+фастер виспер => faster-whisper
+кудой | куду | куде => CUDA
+кудэнн | кудн => cuDNN
+опенджиэль | опен джи эль => OpenGL
+
+# ── databases & infra ─────────────────────────────────────
+постгрес~ | постгре~ | постгрескуэль => PostgreSQL
+май эс кью эль | майскуэль => MySQL
+эскьюлайт | эс кью лайт | sql лайт => SQLite
+монго | монгодб | монго дэ бэ => MongoDB
+редис | редиса | редисе | редисом | рэдис~ => Redis
+эластик~ | эластиксерч => Elasticsearch
+супабейз~ | супабэйз~ => Supabase
+файрбейз~ | файербейз~ => Firebase
+докер~ | доккер~ => Docker
+докер компоуз | докер компос => Docker Compose
+кубернетис~ | кубер~ | кубернетес~ => Kubernetes
+кубектл | кубконтрол => kubectl
+хельм~ => Helm
+терраформ~ => Terraform
+ансибл~ => Ansible
+нджинкс~ | энджинкс~ | нгинкс~ => nginx
+апач~ => Apache
+кэдди => Caddy
+амазон веб сервисес | эй дабл ю эс | авс => AWS
+гугл клауд | джи си пи => Google Cloud
+азур~ => Azure
+версель~ | верцель~ => Vercel
+нетлифай => Netlify
+клаудфлер~ | клаудфлэр~ | cloudflare~ => Cloudflare
+хероку => Heroku
+линукс~ => Linux
+арч линукс | арч => Arch Linux
+убунту => Ubuntu
+дебиан~ => Debian
+федора => Fedora
+виндовс~ | винда | винду => Windows
+мак ос | макос => macOS
+вэйланд~ | вейланд~ => Wayland
+хайпрленд~ | хайпрлэнд => Hyprland
+кде | кей ди и => KDE
+гном~ => GNOME
+системд | систем ди => systemd
+пайпвайр~ => PipeWire
+пакман~ => pacman
+яй | йей => yay
+хомбрю => Homebrew
+
+# ── tools ─────────────────────────────────────────────────
+гитхаб~ | гит хаб~ | гитхап~ => GitHub
+гитлаб~ | гит лаб~ => GitLab
+битбакет~ => Bitbucket
+гит => git
+гит пуш | гитпуш => git push
+гит пул | гит пулл => git pull
+гит коммит => git commit
+гит клон | гит клоун => git clone
+гит статус => git status
+гит чекаут => git checkout
+гит мерж | гит мердж => git merge
+гит ребейз | гит рибейз => git rebase
+гит стэш | гит стеш => git stash
+гит диф | гит дифф => git diff
+гит лог => git log
+гит экшенс | гитхаб экшенс | github экшенс => GitHub Actions
+пул реквест~ | пулл реквест~ | пулреквест~ | пул риквест~ => pull request
+мерж реквест~ | мердж реквест~ => merge request
+си ай си ди | сиайсиди => CI/CD
+вс код | ви эс код | вскод | вэ эс код => VS Code
+вим~ => Vim
+неовим~ | нео вим~ => Neovim
+джетбрейнс~ => JetBrains
+тмукс~ | ти мукс => tmux
+зиш | зет эс эйч => zsh
+фиш шелл => fish
+карго билд => cargo build
+карго ран => cargo run
+карго тест => cargo test
+карго чек => cargo check
+карго клиппи | клиппи => cargo clippy
+карго адд => cargo add
+карго~ => cargo
+растап~ => rustup
+энпиэм | эн пи эм | нпм => npm
+энпиэм инсталл | нпм инсталл | нпм install | npm инсталл => npm install
+нпм ран дев | энпиэм ран дев | npm ран дев => npm run dev
+нпм ран билд | npm ран билд => npm run build
+пи эн пи эм | пнпм => pnpm
+ярн => yarn
+пип инсталл | пип install => pip install
+пип => pip
+юви | ю ви => uv
+поэтри => Poetry
+вирутал энв | венв | виртуалэнв => venv
+мейк файл | мэйкфайл => Makefile
+симейк | си мейк => CMake
+вебсторм~ => WebStorm
+постман~ => Postman
+курл | керл => curl
+вгет => wget
+эс эс эйч | ссх | ссш => SSH
+джей кью | жку => jq
+рипгреп | ар джи => ripgrep
+греп~ => grep
+сед => sed
+авк => awk
+крон => cron
+сентри => Sentry
+графана | графану => Grafana
+фигма | фигму | фигме | фигмой => Figma
+нотион~ | ноушн~ | ноушен~ => Notion
+слак~ => Slack
+дискорд~ => Discord
+телеграм~ | телега | телегу | телеге => Telegram
+джира | джиру | джире => Jira
+линеар => Linear
+обсидиан~ => Obsidian
+хаггинг фейс | хаггингфейс | хагинг фейс => Hugging Face
+оллама | олламу => Ollama
+лангчейн~ | ланг чейн~ => LangChain
+стрим джейсон | стрим json => stream-json
+
+# ── files ─────────────────────────────────────────────────
+ридми | рид ми => README
+пакадж джейсон | пэкедж джейсон | package джейсон | пакет json => package.json
+карго томл | cargo томл | карготомл => Cargo.toml
+карго лок => Cargo.lock
+тсконфиг | тс конфиг | ts конфиг => tsconfig.json
+докерфайл~ | докер файл~ => Dockerfile
+гитигнор~ | гит игнор~ => .gitignore
+дот энв | точка энв | дотэнв => .env
+мейн рс | мэйн рс | main рс => main.rs
+либ рс | lib рс => lib.rs
+индекс эйч ти эм эль | индекс хтмл => index.html
+индекс тс | index тс => index.ts
+апп джей эс | app джей эс => app.js
+стайл цсс | style цсс => style.css
+клод мд | claude мд => CLAUDE.md
+скилл мд | скил мд | skill мд => SKILL.md
+агентс мд => AGENTS.md
+чат тхт | чат txt => chat.txt
+таск тхт | таск txt => task.txt
+протокол мд => PROTOCOL.md
+
+# ── acronyms & concepts ──────────────────────────────────
+эй пи ай | апи | апишка | апишку | апишке => API
+рест апи | рест эй пи ай => REST API
+эс ди кей | сдк => SDK
+си эл ай | клиай | си эл ай шка => CLI
+ю ай | юай => UI
+ю икс | юикс => UX
+ю ай ю икс => UI/UX
+эйч ти ти пи | хттп => HTTP
+эйч ти ти пи эс | хттпс => HTTPS
+ю ар эл | урл~ => URL
+ю ю ай ди | юид => UUID
+джей дабл ю ти | джейвити | жвт => JWT
+о аут | оаут | о ауф => OAuth
+эс эс эль | ссл => SSL
+ти эль эс | тлс => TLS
+ди эн эс | днс => DNS
+ай пи | айпи => IP
+ти си пи | тсп => TCP
+ю ди пи | удп => UDP
+си пи ю | цпу => CPU
+джи пи ю | гпу => GPU
+эр эй эм | рам => RAM
+эс эс ди | ссд => SSD
+ю эс би | юсб => USB
+ай дэ е | иде | айдиишка => IDE
+ди би | дэ бэ => DB
+орм | о ар эм => ORM
+крад | си ар ю ди => CRUD
+эм ви пи | эмвипи => MVP
+пи ар => PR
+код ревью | кодревью => код-ревью
+юнит тест => unit-тест
+юнит тесты => unit-тесты
+юнит тестов => unit-тестов
+е ту е | е2е | енд ту енд => e2e
+ти ди ди | тдд => TDD
+дев опс | девопс => DevOps
+ас инк | эсинк => async
+эвейт | авейт => await
+асинк эвейт | асинк авейт | эсинк эвейт => async/await
+промис~ => Promise
+коллбэк~ | колбэк~ | колбек~ => callback
+юз эффект | юзэффект => useEffect
+юз стейт | юзстейт => useState
+стейт => state
+пропс~ => props
+энам~ | енам~ => enum
+стракт | стракта | страктом | стракты => struct
+трейт~ => trait
+опшн | опшен => Option
+резалт => Result
+анврап | анрап => unwrap
+мутекс~ | мьютекс~ => Mutex
+арк => Arc
+лайфтайм~ => lifetime
+бороу чекер | борроу чекер | боров чекер => borrow checker
+джейсон эр пи си | json эр пи си => JSON-RPC
+эр пи си => RPC
+веб хук~ | вебхук~ => webhook
+эндпоинт~ | энд поинт~ => endpoint
+фронтенд~ | фронт энд~ => frontend
+бэкенд~ | бэк энд~ | бекенд~ => backend
+фулстек~ | фул стек~ => fullstack
+продакшн | продакшен => production
+стейджинг => staging
+локалхост~ | локал хост~ => localhost
+порт три тысячи => порт 3000
+дотфайл~ => dotfiles
+фича флаг~ => feature flag
+лоадер~ => loader
+тултип~ => tooltip
+дропдаун~ => dropdown
+тогл~ | тоггл~ => toggle
+чекбокс~ => checkbox
+скроллбар~ | скролбар~ => scrollbar
+флексбокс~ => flexbox
+гридом | грид => grid
+эс ви джи | свг => SVG
+пи эн джи | пнг => PNG
+джей пег | джипег | жпег => JPEG
+вебп | веб пи => WebP
+эм пи четыре | мп4 => MP4
+пэ дэ эф | пдф => PDF
+эс и о | сео => SEO
+а би тест~ | аб тест~ => A/B-тест
+
+[drop]
+Продолжение следует...
+Продолжение следует
+Субтитры сделал DimaTorzok
+Субтитры создавал DimaTorzok
+Субтитры делал DimaTorzok
+Редактор субтитров А.Синецкая
+Корректор А.Кулакова
+Спасибо за просмотр!
+Спасибо за просмотр
+Спасибо за внимание!
+Подписывайтесь на канал
+Подписывайтесь на наш канал
+Ставьте лайки
+Всем пока!
+До новых встреч!
+Субтитры подготовлены
+Аплодисменты
+Музыка
+[музыка]
+[Музыка]

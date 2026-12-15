@@ -1,0 +1,11 @@
+app/target/
+app/gen/
+voice/.venv/
+voice/last.wav
+voice/server.log
+chats/
+.trash/
+.active
+.combined-state.json
+.models-*.json
+*.bak

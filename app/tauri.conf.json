@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Combined",
+  "version": "0.1.0",
+  "identifier": "dev.combined.work",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Combined",
+        "width": 1080,
+        "height": 800,
+        "minWidth": 480,
+        "minHeight": 480,
+        "backgroundColor": "#000000",
+        "dragDropEnabled": false,
+        "decorations": true
+      }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.png"] }
+}
