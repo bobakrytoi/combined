@@ -12,6 +12,10 @@ Combined is a Linux desktop app that puts Claude Code and OpenAI Codex in the sa
 > [!NOTE]
 > **Combined is in beta.** Development will continue if the project gets even a little community activity. If you find Combined useful, a star, a bug report, or a feature request helps show your interest.
 
+[![Combined in action: a 38-second live demo (click for the full video with sound)](docs/images/demo.gif)](docs/demo.mp4)
+
+*Live demo with sample data. Click it to open the full video with sound.*
+
 You can also [dictate prompts with Whisper](docs/SETUP.md#dictation). Speech recognition runs locally.
 
 ![A demo of Claude offering two album covers while Codex reports on audio playback](docs/images/workspace.png)
